@@ -1,0 +1,14 @@
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.exe
+*.out
+*.app
+*.dll
+*.dylib
+x86/
+x64/
+cmake-build-*/
